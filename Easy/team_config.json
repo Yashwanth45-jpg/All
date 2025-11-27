@@ -1,6 +1,6 @@
 {
   "team_id": "team_01",
-  "seed": 900,
+  "seed": 42,
   "grid_config": {
     "traffic_lights": 4,
     "cows": 3,
